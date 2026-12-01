@@ -13,7 +13,7 @@ Abaixo, referências sugeridas pelo e para o grupo.
 5. Save The Cat! - Blake Snyder
 6. The Anatomy Of Story - John Truby
 7. Desenvolvimento De Projetos Audiovisuais: Pela Metodologia DPA - Pablo Del Teso
-8. Como Criar Histórias: Um Guia Prático Para Escritores - Ursula Le Guin
+8. Como Criar Histórias: Um Guia Prático Para Escritores - Úrsula Le Guin
 
 
 ### Literatura
@@ -23,7 +23,12 @@ Abaixo, referências sugeridas pelo e para o grupo.
 3. Ilíada - Homero
 4. Odisséia - Homero
 5. Lavoura Arcaica - Raduan Nassar
+6. Aqueles Que Se Afastam De Omelas - Úrsula Le Guin
 
 ### Lei
 
 1. Curso De Direito De Propriedade Intelectual - Neto
+
+### Roteiros
+
+1. [Tertúlia Narrativa](https://www.tertulianarrativa.com.br) (Página que disponibiliza vários roteiros de obras consagradas)
