@@ -13,6 +13,7 @@ Abaixo, referências sugeridas pelo e para o grupo.
 5. Save The Cat! - Blake Snyder
 6. The Anatomy Of Story - John Truby
 7. Desenvolvimento De Projetos Audiovisuais: Pela Metodologia DPA - Pablo Del Teso
+8. Como Criar Histórias: Um Guia Prático Para Escritores - Ursula Le Guin
 
 
 ### Literatura
