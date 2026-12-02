@@ -32,3 +32,7 @@ Abaixo, referências sugeridas pelo e para o grupo.
 ### Roteiros
 
 1. [Tertúlia Narrativa](https://www.tertulianarrativa.com.br) (Página que disponibiliza vários roteiros de obras consagradas)
+
+### Podcasts
+
+1. [Jornada Da Odisséia](https://open.spotify.com/show/0iISwT9XAxMgw0rfU4bCZr?si=f95c3923426b4af5)
